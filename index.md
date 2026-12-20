@@ -1,9 +1,9 @@
 ---
 layout: home
 ---
-<b>When:</b> TTh 3:00 PM - 4:15 PM, <b>Where:</b> BHEE | Room 129
+<b>When:</b> TTh 9:00 AM - 10:15 AM, <b>Where:</b> BHEE | Room 129
 
-Join our [Piazza](https://piazza.com/purdue/spring2026/ece469) for course related collaborations!
+Join our [Piazza](https://piazza.com/purdue/spring2027/ece469) for course related collaborations!
 
 
 <iframe src="https://calendar.google.com/calendar/embed?src=0d4e4e6e3e7b74cf6e8496c0a3ad1895940019fca20a60d5842217fe8e684240%40group.calendar.google.com&ctz=America%2FIndiana%2FIndianapolis" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>

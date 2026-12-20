@@ -79,6 +79,9 @@ layout: default
         <div style="width:65%; float: left">
             <div class="profile-pic-gallary ">
                 <h2>Teaching Assistants</h2>
+                {% if site.data.people.teaching_assistants.size == 0 %}
+                <p>To be announced.</p>
+                {% endif %}
                 {% for ta in site.data.people.teaching_assistants %}
                 <div class="image--cover-container">
                     <img src="{{ta.profile_pic | prepend: site.baseurl }}" class="image--cover">

@@ -27,7 +27,7 @@ UNIX
 x86 Emulation
 -------------
 
--   [QEMU](http://www.qemu.org/) ([manual](http://wiki.qemu.org/Qemu-doc.html))
+-   [QEMU](http://www.qemu.org/) ([manual](https://www.qemu.org/docs/master/))
 -   [Bochs](http://bochs.sourceforge.net) ([manual](http://bochs.sourceforge.net/doc/docbook/user/index.html), [debugging](http://bochs.sourceforge.net/doc/docbook/user/internal-debugger.html))
 
 x86 Assembly Language
@@ -52,14 +52,14 @@ x86 Assembly Language
     > -   [MP specification](static_files/read/ia32/MPspec.pdf)
     > -   [IO APIC](static_files/read/ia32/ioapic.pdf)
 
--   [AMD64 Architecture Programmer's Manual](https://developer.amd.com/resources/developer-guides-manuals/).
+-   [AMD64 Architecture Programmer's Manual](https://www.amd.com/en/search/documentation/hub.html#q=AMD64%20Architecture%20Programmer's%20Manual).
 
     > -   Covers both the "classic" 32-bit x86 architecture and the new 64-bit extensions supported by the latest AMD and Intel processors.
 
 -   Writing inline assembly language with GCC:
 
     > -   [Brennan's Guide to Inline Assembly](http://www.delorie.com/djgpp/doc/brennan/brennan_att_inline_djgpp.html)
-    > -   [Inline assembly for x86 in Linux](http://www.ibm.com/developerworks/linux/library/l-ia.html)
+    > -   [Inline assembly for x86 in Linux](https://web.archive.org/web/20140510030224/http://www.ibm.com/developerworks/linux/library/l-ia.html)
     > -   [GCC-Inline-Assembly-HOWTO](http://www.ibiblio.org/gferg/ldp/GCC-Inline-Assembly-HOWTO.html)
 
 -   Loading x86 executables in the ELF format:
@@ -78,7 +78,7 @@ PC Hardware Programming
 -   General BIOS and PC bootstrap:
 
     > -   [Wikipedia: BIOS](https://en.wikipedia.org/wiki/BIOS_interrupt_call)
-    > -   [BIOS Services and Software Interrupts](http://www.htl-steyr.ac.at/~morg/pcinfo/hardware/interrupts/inte1at0.htm), Roger Morgan, 1997.
+    > -   [BIOS Services and Software Interrupts](https://web.archive.org/web/20150810180146/http://www.htl-steyr.ac.at/~morg/pcinfo/hardware/interrupts/inte1at0.htm), Roger Morgan, 1997.
     > -   ["El Torito" Bootable CD-ROM Format Specification](static_files/read/boot-cdrom.pdf), Phoenix/IBM, January 1995.
 
 -   VGA display - kern/console.c
@@ -89,17 +89,17 @@ PC Hardware Programming
     > - [Wikipedia: VESA](https://en.wikipedia.org/wiki/VESA_BIOS_Extensions),
     > - [VESA BIOS Extension (VBE) 3.0](http://web.archive.org/web/20080302090304/http://www.vesa.org/public/VBE/vbe3.pdf),
     > - [Video Electronics Standards Association](http://www.vesa.org/), September 1998. [(local copy)](static_files/read/hardware/vbe3.pdf)
-    > - VGADOC, Finn ThÃ¸gersen, 2000. [(local copy - text)](static_files/read/hardware/vgadoc/), [(local copy - ZIP)](static_files/read/hardware/vgadoc4b.zip)
+    > - VGADOC, Finn ThÃ¸gersen, 2000. [(local copy - ZIP)](static_files/read/hardware/vgadoc4b.zip)
     > - [Free VGA Project](http://www.osdever.net/FreeVGA/home.htm).
 
 -   Keyboard and Mouse - kern/console.c
 
-    > - [Adam Chapweske's resources](http://www.computer-engineering.org/index.html).
+    > - [Adam Chapweske's resources](https://web.archive.org/web/20120710005049/http://www.computer-engineering.org/index.html).
 
 -   8253/8254 Programmable Interval Timer (PIT) - inc/timerreg.h
 
-    > - [82C54 CHMOS Programmable Interval Timer](http://www.intel.com/design/archives/periphrl/docs/23124406.htm), Intel, October 1994. [(local copy)](static_files/read/hardware/82C54.pdf)
-    > - [Data Solutions 8253/8254 Tutorial](http://www.decisioncards.com/io/tutorials/8254_tut.html)
+    > - [82C54 CHMOS Programmable Interval Timer](https://web.archive.org/web/20170424131815/http://www.intel.com/design/archives/periphrl/docs/23124406.htm), Intel, October 1994. [(local copy)](static_files/read/hardware/82C54.pdf)
+    > - [Data Solutions 8253/8254 Tutorial](https://web.archive.org/web/20110115062819/http://www.decisioncards.com/io/tutorials/8254_tut.html)
 
 -   8259/8259A Programmable Interrupt Controller (PIC) - kern/picirq.\*
 
@@ -110,7 +110,7 @@ PC Hardware Programming
     > - [Phil Storrs PC Hardware book](http://web.archive.org/web/20040603021346/http://members.iweb.net.au/~pstorr/pcbook/)
     > - [Understanding the CMOS](http://web.archive.org/web/20040603021346/http://members.iweb.net.au/~pstorr/pcbook/book5/cmos.htm)
     > - [A list of what is in the CMOS](http://web.archive.org/web/20040603021346/http://members.iweb.net.au/~pstorr/pcbook/book5/cmoslist.htm)
-    > - [CMOS Map Table](http://www.bioscentral.com/misc/cmosmap.htm),
+    > - [CMOS Map Table](https://web.archive.org/web/20240119203005/http://www.bioscentral.com/misc/cmosmap.htm),
     > - [CMOS Map](http://bochs.sourceforge.net/techspec/CMOS-reference.txt)
     > - [M48T86 PC Real-Time Clock](static_files/read/hardware/M48T86.pdf)
 
@@ -118,16 +118,16 @@ PC Hardware Programming
 -   16550 UART Serial Port - kern/console.c
 
     > - [Wikipedia: Serial port](https://en.wikipedia.org/wiki/Serial_port)
-    > - [PC16550D Universal Asynchronous Receiver/Transmitter with FIFOs](http://www.ti.com/lit/ds/symlink/pc16550d.pdf)
+    > - [PC16550D Universal Asynchronous Receiver/Transmitter with FIFOs](https://web.archive.org/web/20190614121232/http://www.ti.com/lit/ds/symlink/pc16550d.pdf)
     > - [Technical Data on 16550](http://byterunner.com/16550.html)
-    > - [Interfacing the Serial / RS232 Port](http://www.beyondlogic.org/serial/serial.htm)
+    > - [Interfacing the Serial / RS232 Port](https://web.archive.org/web/20111225015415/http://www.beyondlogic.org/serial/serial.htm)
 
 -   IEEE 1284 Parallel Port - kern/console.c
 
     > - [Parallel Port Central](http://janaxelson.com/parport.htm)
-    > - [Parallel Port Background](http://www.fapo.com/porthist.htm)
-    > - [IEEE 1284 - Updating the PC Parallel Port](http://zone.ni.com/devzone/cda/tut/p/id/3466)
-    > - [Interfacing the Standard Parallel Port](http://www.beyondlogic.org/spp/parallel.htm)
+    > - [Parallel Port Background](https://web.archive.org/web/20110101022924/http://www.fapo.com/porthist.htm)
+    > - [IEEE 1284 - Updating the PC Parallel Port](https://web.archive.org/web/20120214211324/http://zone.ni.com/devzone/cda/tut/p/id/3466)
+    > - [Interfacing the Standard Parallel Port](https://web.archive.org/web/20111228070619/http://www.beyondlogic.org/spp/parallel.htm)
 
 -   IDE hard drive controller - fs/ide.c
 
@@ -139,8 +139,8 @@ PC Hardware Programming
 
     > - [Sound Blaster Series Hardware Programming Guide](static_files/read/hardware/SoundBlaster.pdf)
     > - [8237A High Performance Programmable DMA Controller](static_files/read/hardware/8237A.pdf)
-    > - [Sound Blaster 16 Programming Document](http://homepages.cae.wisc.edu/~brodskye/sb16doc/sb16doc.html)
-    > - [Sound Programming](http://www.inversereality.org/tutorials/sound%20programming/soundprogramming.html)
+    > - [Sound Blaster 16 Programming Document](https://web.archive.org/web/20210623142741/http://homepages.cae.wisc.edu/~brodskye/sb16doc/sb16doc.html)
+    > - [Sound Programming](https://web.archive.org/web/20081013090234/http://www.inversereality.org/tutorials/sound%20programming/soundprogramming.html)
 
 -   E100 Network Interface Card:
 

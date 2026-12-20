@@ -4,29 +4,4 @@ instructors:
     webpage: https://machiry.github.io/
     email: amachiry@purdue.edu
 
-teaching_assistants:
-  - name: Aditya Padala
-    profile_pic: /_images/pp/aditya.jpg
-    webpage: https://in.linkedin.com/in/aditya-vardhan-padala-93686919b
-    email: padalaa@purdue.edu
-
-  - name: Abhilash Ashok Achary
-    profile_pic: /_images/pp/abhilash.jpg
-    webpage: https://www.linkedin.com/in/abhilash-ashok-achary/
-    email: achary0@purdue.edu
-
-  - name: Ayushi Sharma
-    profile_pic: /_images/pp/ayushi.jpg
-    webpage: https://in.linkedin.com/in/ayushisharmax86
-    email: sharm616@purdue.edu
-  
-  - name: Sneha Reddy Palreddy
-    profile_pic: /_images/pp/sneha.jpg
-    webpage: https://www.linkedin.com/in/snehareddypalreddy
-    email: spalred@purdue.edu
-
-  - name: Vineet Vinod
-    profile_pic: /_images/pp/vineet.jpg
-    webpage: https://www.linkedin.com/in/vineetvinod/
-    email: vinod3@purdue.edu
-
+teaching_assistants: []  # TBA for Spring 2027
