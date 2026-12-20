@@ -12,24 +12,23 @@ implement locks and other synchronization mechanisms and how to resolve deadlock
 evaluation: "
 We will use the following distribution for grading:
 <ul>
-  <li>Labs (Total: 70%).</li>
+  <li>Labs (Total: 50%).</li>
   <ul>
-  <li>Lab 1 (3%)</li>
-  <li>Lab 2 (8%)</li>
-  <li>Lab 3 (14%)</li>
-  <li>Lab 4 (25%)</li>
-  <li>Lab 5 (20%)</li>
+  <li>Lab 1 (2%)</li>
+  <li>Lab 2 (5.5%)</li>
+  <li>Lab 3 (10%)</li>
+  <li>Lab 4 (18%)</li>
+  <li>Lab 5 (14.5%)</li>
   </ul>
   <li>10 Quizzes (Total (Maximum): 5%) --- 5 top scoring quizzes will be used for grading</li>
   <ul>
   <li> Attempting a Quiz (0.5% each) --- Maximum 2.5% </li>
   <li> Maximum Quiz score (0.5% each) --- Maximum 2.5% --- Only top 5 perfect scores will be considered</li>
   </ul>
-  <li>Midterm (12.5%).</li>
-  <li>Final (12.5%).</li>
-  <li>Some extra credits in JOS Labs (1% or 2% each).</li>
+  <li>Midterm (22.5%).</li>
+  <li>Final (22.5%).</li>
 </ul>
-This is an implementation heavy and relatively tough course with more than one-third of the grade depends on the successful
+This is an implementation heavy and relatively tough course with half of the grade depending on the successful
 completion of the labs.
 
 <p/>
@@ -102,7 +101,7 @@ Students are encouraged to talk to the TAs or the instructor on programming assi
 
 You may discuss assignments in a general way with other students, for example, via the class mailing list, but you must
 not consult any one else's written work. No discussion of or sharing of specific code or written answers is allowed,
-and each team of students must write their own solution to the problem. Any sources used outside of the class
+and each student must write their own solution to the problem. Any sources used outside of the class
 textbook/handouts/lectures must be explicitly acknowledged at the top of the assignment affected.
 
 Note this policy requires you to protect your files against electronic copying using UNIX file protection, to not
